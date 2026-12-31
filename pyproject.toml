@@ -1,0 +1,32 @@
+[project]
+name = "mnist-from-scratch"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.170.8",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pillow>=13.0.0",
+    "python-multipart>=0.0.37",
+    "scikit-learn",
+    "seaborn",
+    "torch",
+    "torchvision",
+    "uvicorn>=0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.7.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[build-system]
+requires = ["uv_build"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "mnist_app"
